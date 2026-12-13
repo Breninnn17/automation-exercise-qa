@@ -39,7 +39,7 @@ https://automationexercise.com/
 - [x] Criação da collection Postman com 16 cenários de API
 - [x] Implementação de 42 cenários automatizados com Cypress
 - [x] Configuração do GitHub Actions
-- [ ] Execução dos testes e registro de evidências
+  
 
 ## Estrutura do projeto
 
