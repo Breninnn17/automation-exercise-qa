@@ -1,6 +1,3 @@
-Descrição detalhada
-Implementa seis cenários automatizados de login, contemplando fluxos positivos, negativos e validações de campos obrigatórios.
-
 Boas práticas aplicadas
 - Page Object para reutilização de código.
 - Rastreabilidade com os identificadores dos cenários BDD.
