@@ -1,6 +1,3 @@
-Descrição detalhada
-Implementa seis cenários automatizados de cadastro, incluindo dados válidos, e-mail duplicado, campos obrigatórios e formato inválido de e-mail.
-
 Boas práticas aplicadas
 - Geração dinâmica de e-mails para evitar duplicidade.
 - Utilização de dados fictícios.
