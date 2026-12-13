@@ -1,3 +1,14 @@
+Descrição detalhada
+Implementa seis cenários automatizados de login, contemplando fluxos positivos, negativos e validações de campos obrigatórios.
+
+Boas práticas aplicadas
+- Page Object para reutilização de código.
+- Rastreabilidade com os identificadores dos cenários BDD.
+- beforeEach para preparar o ambiente antes de cada teste.
+- Variáveis de ambiente para proteger credenciais.
+- Massa de dados dinâmica.
+- Independência entre os cenários
+
 import paginaLogin from '../pages/pagina-login';
 
 describe('Funcionalidade de login', () => {
