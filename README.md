@@ -34,14 +34,11 @@ https://automationexercise.com/
 
 ## Etapas do projeto
 
-- [ ] Análise e exploração do sistema
-- [ ] Elaboração do plano de testes
-- [ ] Criação dos cenários de testes
-- [ ] Execução de testes manuais e exploratórios
-- [ ] Documentação de bugs encontrados
-- [ ] Testes de API com Postman
-- [ ] Automação de testes com Cypress
-- [ ] Integração contínua com GitHub Actions
+- [✅] Análise e exploração do sistema
+- [✅] Elaboração do plano de testes
+- [✅] Criação dos cenários de testes
+- [✅] Testes de API com Postman
+- [✅] Automação de testes com Cypress
 
 
 Breno Neves - Analista de Qualidade de Software (QA)
