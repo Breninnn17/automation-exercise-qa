@@ -1,3 +1,11 @@
+Boas práticas aplicadas
+- Integração contínua com GitHub Actions.
+- Gerenciamento de credenciais com GitHub Secrets.
+- Execução em ambiente Linux.
+- Armazenamento de evidências de testes.
+- Retenção de evidências por sete dias.
+- Limite de tempo de execução da pipeline
+
 name: Testes Automatizados Cypress
 
 on:
